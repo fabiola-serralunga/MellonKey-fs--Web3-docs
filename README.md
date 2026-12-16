@@ -6,7 +6,7 @@ Document originally drafted in Spanish by https://github.com/fabiola-serralunga.
 ### v3.0.0 **Silmarilli Collection - The Borne, the Cast, and the Fallen**  
 by MellonKey◉fs◉ - Documentation
 
-Successor to *Mellon-Key-Decrypt* v3.0.0 | A non-commercial proof of concept: a decentralized gallery where each artwork is certified by a Soulbound Token (SBT) on Base Sepolia. Claiming the token unlocks the original digital asset, delivered through web3 and the blockchain.
+Successor to *Mellon-Key-Decrypt* v2.1.0 | A non-commercial proof of concept: a decentralized gallery where each artwork is certified by a Soulbound Token (SBT) on Base Sepolia. Claiming the token unlocks the original digital asset, delivered through web3 and the blockchain.
 
 No cookies. No analytics. No backend. No accounts.
 
