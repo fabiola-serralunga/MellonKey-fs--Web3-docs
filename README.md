@@ -18,7 +18,7 @@ ARWEAVE TXID | ar://`s9XpyTlmnmnCTQGOYOglAbtRtYpR-RxCQV_CZ87zFc4`
 *You can find the best Arweave gateway right now—or compare others based on performance—by visiting my site at*
 **https://arweave-via-ario.pages.dev/**
 
-E.g. https://aro.noddex.com/s9XpyTlmnmnCTQGOYOglAbtRtYpR-RxCQV_CZ87zFc
+E.g. https://aro.noddex.com/s9XpyTlmnmnCTQGOYOglAbtRtYpR-RxCQV_CZ87zFc4
 
 **Developer's note (valid for 2026-12-15)**: Because Arweave gateway URLs combine a Base32-encoded sandbox subdomain, a gateway host, and a TXID, they tend to be long—gateways isolate each transaction on its own case-insensitive subdomain for browser security. To address this, name and domain resolution on Arweave works much like DNS replaces raw addresses in Web2. Right now, the ecosystem is awaiting the rollout of Permaweb Names, an initiative led by Forward Research (headed by Arweave and AO founder Sam Williams), which is set to become the true decentralized, public-good naming solution for the network. 
 
