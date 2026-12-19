@@ -27,9 +27,7 @@ The context is key to understanding why Arweave is taking the initiative once ag
 Let me elaborate a bit further. HyperBEAM changes the trust model, not just the availability model. Access stops being something you *trust* and becomes something you *verify*: responses carry hashpaths against Arweave commitments, so an invalid or censored answer is detectable rather than merely avoidable, and `hb_store_multi` resolves across multiple peers in parallel, taking the first *verified* result rather than the first to respond. At the same time, the access layer stops being a monolithic endpoint: `arweave.net` is served from a distributed set of HyperBEAM nodes, and devices like `~name@1.0`, `~scheduler@1.0` and `~copycat@1.0` move resolution, scheduling and indexing into local-first, verifiable computation (a node indexes Arweave blocks itself by default, with a shared block index and header-only schedules). The practical shift: "switch to another or run your own" stops being an escape hatch you exercise after a failure and becomes the default
 architecture — replaceability is no longer a promise about access, it is a property enforced by verification and parallel resolution.
 
-Note on current alternatives (as of December 2026): While Permaweb Names is still in development, existing options include ArNS (Arweave Name Service) provided by AR.IO, cross-chain Web3 services like Ethereum Name Service (ENS), Unstoppable Domains, or Handshake (HNS) linked to the transaction ID, and traditional DNS providers (such as Cloudflare or Namecheap) that connect classic domains to a gateway via CNAME and TXT records. Since this is a portfolio project, purchasing a domain or ArNS name isn't warranted, though these approaches are already used in projects focused on decentralization, digital sovereignty, and governance.
-This project used the AR.IO devnet (integrated with Solana devnet) for technical testing.
-
+Note on current alternatives (as of December 2026): While Permaweb Names is still in development, existing options include ArNS (Arweave Name Service) provided by AR.IO, cross-chain Web3 services like Ethereum Name Service (ENS), Unstoppable Domains, or Handshake (HNS) linked to the transaction ID, and traditional DNS providers (such as Cloudflare or Namecheap) that connect classic domains to a gateway via CNAME and TXT records. Since this is a portfolio project, purchasing a domain or ArNS name isn't warranted. 
 <br>
 
 ---
@@ -79,8 +77,6 @@ Rather than deploying through curated creator platforms or marketplace contract 
 - **Solidity** contracts (SBT) deployed on Base Sepolia.
 - **Foundry** for contract development, testing, and deployment.
 - **Arweave** for permanent storage of the gallery and the digital assets.
-- **ar.io devnet** for public pre-release testing before mainnet.
-
 ---
 *Stay human, be kind...* 🌿
 
